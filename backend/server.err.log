@@ -1,0 +1,25 @@
+(node:3108) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Unable to start API server: ConnectionRefusedError [SequelizeConnectionRefusedError]
+    at Client._connectionCallback (C:\Users\HP India\OneDrive\Desktop\New folder\backend\node_modules\sequelize\lib\dialects\postgres\connection-manager.js:133:24)
+    at Client._handleErrorWhileConnecting (C:\Users\HP India\OneDrive\Desktop\New folder\backend\node_modules\pg\lib\client.js:379:19)
+    at Client._handleErrorEvent (C:\Users\HP India\OneDrive\Desktop\New folder\backend\node_modules\pg\lib\client.js:389:19)
+    at Connection.emit (node:events:508:28)
+    at Socket.reportStreamError (C:\Users\HP India\OneDrive\Desktop\New folder\backend\node_modules\pg\lib\connection.js:56:12)
+    at Socket.emit (node:events:508:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  parent: AggregateError [ECONNREFUSED]: 
+      at internalConnectMultiple (node:net:1142:49)
+      at afterConnectMultiple (node:net:1723:7) {
+    code: 'ECONNREFUSED',
+    [errors]: [ [Error], [Error] ]
+  },
+  original: AggregateError [ECONNREFUSED]: 
+      at internalConnectMultiple (node:net:1142:49)
+      at afterConnectMultiple (node:net:1723:7) {
+    code: 'ECONNREFUSED',
+    [errors]: [ [Error], [Error] ]
+  }
+}

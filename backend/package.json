@@ -1,0 +1,30 @@
+{
+  "name": "team-task-manager-backend",
+  "version": "1.0.0",
+  "description": "Express, PostgreSQL and Sequelize API for the Team Task Manager app.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "migrate": "node scripts/migrate.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.1",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
